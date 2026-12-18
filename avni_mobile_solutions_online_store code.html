@@ -1,0 +1,1528 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Avni Mobile Solutions | Online Store — India Ki Lowest Price (Gwalior)</title>
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts: Plus Jakarta Sans & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800;900&display=swap" rel="stylesheet">
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            display: ['Plus Jakarta Sans', 'sans-serif'],
+          },
+          colors: {
+            brandNavy: '#0F172A',
+            brandIndigo: '#16113A',
+            brandCrimson: '#C8102E',
+            brandGold: '#F59E0B',
+            brandGoldBright: '#FBBF24',
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    body {
+      background-color: #F1F5F9;
+      color: #0F172A;
+      overflow-x: hidden;
+    }
+    .hero-banner {
+      background: radial-gradient(circle at 85% 20%, rgba(200, 16, 46, 0.42), transparent 50%),
+                  radial-gradient(circle at 15% 85%, rgba(245, 158, 11, 0.25), transparent 50%),
+                  linear-gradient(135deg, #110B2E 0%, #1E1654 55%, #140D38 100%);
+    }
+    /* Custom scrollbar for drawers */
+    ::-webkit-scrollbar {
+      width: 6px;
+      height: 6px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #F1F5F9;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #CBD5E1;
+      border-radius: 9999px;
+    }
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+  </style>
+</head>
+<body class="font-sans antialiased">
+
+  <!-- Top Promotional Strip -->
+  <div class="bg-gradient-to-r from-brandIndigo via-brandCrimson to-brandIndigo text-white text-[11px] sm:text-xs font-bold py-2 px-3 text-center tracking-wide">
+    🇮🇳 INDIA KI LOWEST PRICE GUARANTEE • 🎁 <span class="text-amber-300 underline">FREE GIFT ON EVERY ORDER</span> • 🚚 Same-Day Gwalior Delivery & Store Pickup
+  </div>
+
+  <!-- Sticky E-Commerce Header -->
+  <header class="sticky top-0 z-40 bg-white border-b border-slate-200 shadow-sm">
+    <div class="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between gap-3 h-16 sm:h-20">
+        
+        <!-- Brand Identity -->
+        <a href="#top" class="flex items-center gap-2.5 shrink-0">
+          <div class="w-10 h-10 sm:w-11 sm:h-11 rounded-xl bg-gradient-to-br from-brandIndigo to-brandCrimson flex items-center justify-center text-amber-400 font-black text-lg shadow-md">
+            <i class="fa-solid fa-mobile-screen-button"></i>
+          </div>
+          <div>
+            <span class="font-display block text-base sm:text-xl font-black tracking-tight text-slate-900 leading-none">
+              AVNI <span class="text-brandCrimson">MOBILE</span>
+            </span>
+            <span class="block text-[10px] sm:text-[11px] font-bold tracking-wider text-slate-500 uppercase mt-0.5">
+              Solutions • Gwalior
+            </span>
+          </div>
+        </a>
+
+        <!-- Desktop Live Search Bar -->
+        <div class="hidden md:flex flex-1 max-w-xl mx-4">
+          <div class="relative w-full">
+            <i class="fa-solid fa-magnifying-glass absolute left-4 top-1/2 -translate-y-1/2 text-slate-400 text-sm"></i>
+            <input
+              type="text"
+              id="desktop-search"
+              placeholder="Search speakers, boAt earbuds, power bank, tripod, charger..."
+              class="w-full pl-11 pr-10 py-2.5 rounded-xl bg-slate-100 border border-slate-200 focus:bg-white focus:border-brandIndigo focus:ring-2 focus:ring-indigo-500/20 text-sm font-medium outline-none transition"
+            />
+            <button id="clear-desktop-search" class="hidden absolute right-3 top-1/2 -translate-y-1/2 text-slate-400 hover:text-slate-700 text-xs p-1">
+              <i class="fa-solid fa-xmark"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- Header Right Actions -->
+        <div class="flex items-center gap-2 sm:gap-3">
+          <!-- Owner Rate Editor Button -->
+          <button
+            id="open-admin-btn"
+            title="Shop Owner Rate & Stock Manager"
+            class="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl bg-amber-50 hover:bg-amber-100 text-amber-800 border border-amber-300 text-xs font-extrabold transition"
+          >
+            <i class="fa-solid fa-pen-to-square"></i>
+            <span class="hidden lg:inline">Rate Editor</span>
+          </button>
+
+          <!-- Direct Call / WhatsApp -->
+          <a
+            href="tel:+919926295109"
+            class="hidden sm:inline-flex items-center gap-1.5 px-3.5 py-2.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-800 text-xs font-bold transition"
+          >
+            <i class="fa-solid fa-phone text-brandCrimson"></i>
+            <span>+91 9926295109</span>
+          </a>
+
+          <!-- Cart Trigger Button -->
+          <button
+            id="open-cart-btn"
+            class="relative inline-flex items-center gap-2 bg-brandIndigo hover:bg-indigo-950 text-white px-4 py-2.5 rounded-xl font-bold text-xs sm:text-sm shadow-md transition active:scale-95"
+          >
+            <i class="fa-solid fa-cart-shopping text-amber-400"></i>
+            <span>Cart</span>
+            <span id="header-cart-count" class="inline-flex items-center justify-center min-w-[20px] h-5 px-1.5 rounded-full bg-brandCrimson text-white text-[11px] font-black">
+              0
+            </span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Live Search Bar -->
+      <div class="md:hidden pb-3">
+        <div class="relative w-full">
+          <i class="fa-solid fa-magnifying-glass absolute left-3.5 top-1/2 -translate-y-1/2 text-slate-400 text-xs"></i>
+          <input
+            type="text"
+            id="mobile-search"
+            placeholder="Search products, brands, offers..."
+            class="w-full pl-9 pr-8 py-2 rounded-xl bg-slate-100 border border-slate-200 focus:bg-white focus:border-brandIndigo text-xs font-medium outline-none"
+          />
+        </div>
+      </div>
+    </div>
+
+    <!-- Category Navigation Strip -->
+    <div class="bg-slate-50 border-t border-slate-200/80">
+      <div class="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8">
+        <div id="category-bar" class="flex items-center gap-2 py-2.5 overflow-x-auto no-scrollbar">
+          <button data-cat="all" class="cat-pill active shrink-0 px-4 py-1.5 rounded-full text-xs font-extrabold bg-brandIndigo text-white shadow-sm transition">
+            All Products (15)
+          </button>
+          <button data-cat="speakers" class="cat-pill shrink-0 px-4 py-1.5 rounded-full text-xs font-bold bg-white text-slate-700 border border-slate-200 hover:border-brandIndigo transition">
+            🔊 Speakers
+          </button>
+          <button data-cat="earbuds" class="cat-pill shrink-0 px-4 py-1.5 rounded-full text-xs font-bold bg-white text-slate-700 border border-slate-200 hover:border-brandIndigo transition">
+            🎧 Earbuds & Earphones
+          </button>
+          <button data-cat="powerbanks" class="cat-pill shrink-0 px-4 py-1.5 rounded-full text-xs font-bold bg-white text-slate-700 border border-slate-200 hover:border-brandIndigo transition">
+            🔋 Power Banks
+          </button>
+          <button data-cat="creators" class="cat-pill shrink-0 px-4 py-1.5 rounded-full text-xs font-bold bg-white text-slate-700 border border-slate-200 hover:border-brandIndigo transition">
+            🎥 Tripods & Mics
+          </button>
+          <button data-cat="chargers" class="cat-pill shrink-0 px-4 py-1.5 rounded-full text-xs font-bold bg-white text-slate-700 border border-slate-200 hover:border-brandIndigo transition">
+            ⚡ Chargers & Cables
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main id="top">
+
+    <!-- Compact E-Commerce Hero Banner -->
+    <section class="hero-banner text-white py-8 sm:py-12 border-b border-amber-400/20">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
+          <div class="lg:col-span-8 space-y-4">
+            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-amber-400/15 border border-amber-400/40 text-amber-300 text-xs font-extrabold">
+              <i class="fa-solid fa-bolt"></i>
+              <span>AVNI MOBILE SOLUTIONS • MAIN ROAD KHURERI, MURAR, GWALIOR</span>
+            </div>
+            <h1 class="font-display text-2xl sm:text-4xl lg:text-5xl font-black tracking-tight leading-tight">
+              <span class="text-amber-400">INDIA KI LOWEST PRICE</span> — Online Order Karein Ya Shop Se Pick Karein!
+            </h1>
+            <p class="text-slate-200 text-xs sm:text-base max-w-2xl leading-relaxed">
+              boAt, Noise, Digitek, Zebronics aur Portronics ke 100% Original Gadgets sabse kam rate par. Online cart mein add karke <strong class="text-amber-300">Cash on Delivery (COD)</strong> ya <strong class="text-amber-300">Shop Pickup</strong> book karein — har order par <span class="underline font-bold text-white">FREE GIFT</span> pakka!
+            </p>
+            <div class="flex flex-wrap items-center gap-3 pt-1">
+              <a href="#catalog-section" class="inline-flex items-center gap-2 bg-amber-400 hover:bg-amber-300 text-slate-950 font-black text-xs sm:text-sm px-5 py-3 rounded-xl shadow-lg transition">
+                <i class="fa-solid fa-bag-shopping"></i>
+                <span>Shop Deals Now</span>
+              </a>
+              <a href="https://wa.me/919926295109?text=Namaste%20Avni%20Mobile%20Solutions!%20Mujhe%20online%20order%20karna%20hai." target="_blank" rel="noopener" class="inline-flex items-center gap-2 bg-emerald-500 hover:bg-emerald-600 text-slate-950 font-extrabold text-xs sm:text-sm px-5 py-3 rounded-xl shadow-lg transition">
+                <i class="fa-brands fa-whatsapp text-base"></i>
+                <span>WhatsApp: +91 9926295109</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Store Highlights Box -->
+          <div class="lg:col-span-4 bg-white/10 backdrop-blur-md border border-white/15 rounded-2xl p-5 space-y-3">
+            <div class="flex items-center justify-between border-b border-white/15 pb-2.5">
+              <span class="text-xs font-extrabold uppercase tracking-wider text-amber-300">Customer Benefits</span>
+              <span class="text-[11px] bg-emerald-500 text-slate-950 font-black px-2.5 py-0.5 rounded-full">OPEN NOW</span>
+            </div>
+            <div class="grid grid-cols-2 gap-2.5 text-xs">
+              <div class="bg-slate-950/50 p-3 rounded-xl border border-white/10">
+                <i class="fa-solid fa-tag text-amber-400 text-base mb-1"></i>
+                <p class="font-bold text-white">Up to 73% OFF</p>
+                <p class="text-slate-300 text-[11px]">Lowest Rate Guarantee</p>
+              </div>
+              <div class="bg-slate-950/50 p-3 rounded-xl border border-white/10">
+                <i class="fa-solid fa-gift text-rose-400 text-base mb-1"></i>
+                <p class="font-bold text-white">Free Gift</p>
+                <p class="text-slate-300 text-[11px]">Included Every Order</p>
+              </div>
+              <div class="bg-slate-950/50 p-3 rounded-xl border border-white/10">
+                <i class="fa-solid fa-truck-fast text-emerald-400 text-base mb-1"></i>
+                <p class="font-bold text-white">COD Available</p>
+                <p class="text-slate-300 text-[11px]">Pay on Delivery / Shop</p>
+              </div>
+              <div class="bg-slate-950/50 p-3 rounded-xl border border-white/10">
+                <i class="fa-solid fa-shield-check text-sky-400 text-base mb-1"></i>
+                <p class="font-bold text-white">100% Original</p>
+                <p class="text-slate-300 text-[11px]">Brand Warranty + Bill</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Product Catalog Section -->
+    <section id="catalog-section" class="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 py-8 sm:py-12">
+      
+      <!-- Toolbar: Results Count & Sort Dropdown -->
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 bg-white p-4 rounded-2xl border border-slate-200 shadow-sm mb-6">
+        <div>
+          <h2 id="catalog-heading" class="font-display text-lg sm:text-xl font-black text-slate-900">
+            All Products — Lowest Price Deals
+          </h2>
+          <p id="results-subtitle" class="text-xs text-slate-500 mt-0.5">
+            Showing 15 original products with free gift offer
+          </p>
+        </div>
+
+        <div class="flex items-center gap-2.5">
+          <label for="sort-select" class="text-xs font-bold text-slate-600 shrink-0">Sort By:</label>
+          <select id="sort-select" class="bg-slate-100 border border-slate-200 rounded-xl px-3 py-2 text-xs font-bold text-slate-800 outline-none focus:border-brandIndigo">
+            <option value="featured">Popularity & Best Deals</option>
+            <option value="price-low">Price: Low to High (₹)</option>
+            <option value="price-high">Price: High to Low (₹)</option>
+            <option value="discount">Highest Discount (% OFF)</option>
+          </select>
+        </div>
+      </div>
+
+      <!-- Product Cards Grid -->
+      <div id="products-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4 sm:gap-6">
+        <!-- Rendered dynamically by JS -->
+      </div>
+
+      <!-- Empty Search State -->
+      <div id="empty-state" class="hidden bg-white rounded-3xl p-12 text-center border border-slate-200 my-6">
+        <div class="w-16 h-16 rounded-2xl bg-slate-100 text-slate-400 flex items-center justify-center text-2xl mx-auto mb-3">
+          <i class="fa-solid fa-box-open"></i>
+        </div>
+        <h3 class="text-lg font-extrabold text-slate-900">Koi product nahi mila</h3>
+        <p class="text-xs sm:text-sm text-slate-500 mt-1">Dusra keyword search karein ya sabhi products dekhne ke liye filter reset karein.</p>
+        <button id="reset-filters-btn" class="mt-4 px-5 py-2.5 rounded-xl bg-brandIndigo text-white text-xs font-bold">
+          Show All Products
+        </button>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Store Footer -->
+  <footer class="bg-brandNavy text-slate-300 border-t border-slate-800 mt-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <div>
+          <div class="flex items-center gap-2.5 mb-3">
+            <div class="w-9 h-9 rounded-xl bg-brandCrimson flex items-center justify-center text-amber-400 font-black">
+              <i class="fa-solid fa-mobile-screen-button"></i>
+            </div>
+            <span class="font-display text-lg font-black text-white">AVNI MOBILE SOLUTIONS</span>
+          </div>
+          <p class="text-xs sm:text-sm text-slate-400 leading-relaxed">
+            India Ki Lowest Price par Smartphones, Bluetooth Speakers, Wireless Earbuds, Power Banks, Tripods aur Mobile Accessories ka sabse bharosemand store.
+          </p>
+          <div class="flex flex-wrap gap-2 mt-4">
+            <span class="text-[11px] font-bold bg-slate-800 text-emerald-400 px-3 py-1 rounded-lg border border-slate-700">✔ 100% Original Products</span>
+            <span class="text-[11px] font-bold bg-slate-800 text-amber-400 px-3 py-1 rounded-lg border border-slate-700">✔ GST Bill Available</span>
+          </div>
+        </div>
+
+        <div>
+          <h4 class="font-display text-sm font-extrabold text-white uppercase tracking-wider mb-3">Shop Address & Timings</h4>
+          <ul class="space-y-2.5 text-xs sm:text-sm">
+            <li class="flex items-start gap-2.5">
+              <i class="fa-solid fa-location-dot text-brandCrimson mt-1"></i>
+              <span>Main Road Khureri, Murar, Gwalior, Madhya Pradesh</span>
+            </li>
+            <li class="flex items-center gap-2.5">
+              <i class="fa-solid fa-clock text-amber-400"></i>
+              <span>Open Daily: 10:00 AM – 9:30 PM</span>
+            </li>
+            <li>
+              <a href="https://maps.google.com/?q=Main+Road+Khureri+Murar+Gwalior+Madhya+Pradesh" target="_blank" rel="noopener" class="inline-flex items-center gap-1.5 text-amber-400 hover:underline font-bold text-xs mt-1">
+                <i class="fa-solid fa-diamond-turn-right"></i> Open in Google Maps
+              </a>
+            </li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="font-display text-sm font-extrabold text-white uppercase tracking-wider mb-3">Order & Customer Support</h4>
+          <p class="text-xs text-slate-400 mb-3">Direct phone ya WhatsApp par bhi apna order book kar sakte hain:</p>
+          <div class="flex flex-col gap-2.5">
+            <a href="tel:+919926295109" class="inline-flex items-center justify-center gap-2 bg-brandCrimson hover:bg-red-700 text-white font-extrabold text-xs sm:text-sm py-2.5 px-4 rounded-xl transition">
+              <i class="fa-solid fa-phone"></i> Call: +91 9926295109
+            </a>
+            <a href="https://wa.me/919926295109?text=Namaste%20Avni%20Mobile%20Solutions!" target="_blank" rel="noopener" class="inline-flex items-center justify-center gap-2 bg-emerald-500 hover:bg-emerald-600 text-slate-950 font-extrabold text-xs sm:text-sm py-2.5 px-4 rounded-xl transition">
+              <i class="fa-brands fa-whatsapp text-base"></i> WhatsApp Support
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="border-t border-slate-800 mt-8 pt-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-slate-500">
+        <p>© 2026 Avni Mobile Solutions, Gwalior. All Rights Reserved.</p>
+        <button id="footer-admin-btn" class="text-amber-400 hover:underline font-bold">
+          <i class="fa-solid fa-gear mr-1"></i> Owner Rate & Stock Manager
+        </button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Mobile Bottom Sticky Cart Bar (Visible when cart has items) -->
+  <div id="mobile-sticky-cart" class="hidden sm:hidden fixed bottom-0 inset-x-0 z-30 bg-brandIndigo text-white px-4 py-3 border-t border-amber-400/30 shadow-2xl flex items-center justify-between">
+    <div>
+      <p id="sticky-cart-items" class="text-[11px] font-bold text-amber-300">0 Items in Cart</p>
+      <p id="sticky-cart-total" class="text-base font-black text-white">₹0</p>
+    </div>
+    <button id="sticky-open-cart" class="bg-amber-400 text-slate-950 font-black text-xs px-5 py-2.5 rounded-xl shadow-md">
+      View Cart & Order <i class="fa-solid fa-arrow-right ml-1"></i>
+    </button>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- SLIDE-OVER SHOPPING CART DRAWER                                       -->
+  <!-- ===================================================================== -->
+  <div id="cart-drawer-backdrop" class="hidden fixed inset-0 z-50 bg-slate-950/60 backdrop-blur-xs transition-opacity">
+    <div id="cart-drawer" class="fixed inset-y-0 right-0 w-full max-w-md bg-white shadow-2xl flex flex-col justify-between">
+      
+      <!-- Drawer Header -->
+      <div class="px-5 py-4 bg-brandIndigo text-white flex items-center justify-between">
+        <div class="flex items-center gap-2.5">
+          <i class="fa-solid fa-cart-shopping text-amber-400 text-lg"></i>
+          <div>
+            <h3 class="font-display font-black text-base">Your Shopping Cart</h3>
+            <p class="text-[11px] text-amber-200">🎁 Free Gift Included on Your Order!</p>
+          </div>
+        </div>
+        <button id="close-cart-btn" class="p-2 rounded-xl bg-white/10 hover:bg-white/20 text-white">
+          <i class="fa-solid fa-xmark text-lg"></i>
+        </button>
+      </div>
+
+      <!-- Cart Items List -->
+      <div id="cart-items-container" class="flex-1 overflow-y-auto p-4 space-y-3 bg-slate-50">
+        <!-- Populated dynamically -->
+      </div>
+
+      <!-- Bill Summary & Checkout Trigger -->
+      <div id="cart-footer" class="p-5 bg-white border-t border-slate-200 space-y-4">
+        <div class="space-y-1.5 text-xs sm:text-sm">
+          <div class="flex justify-between text-slate-500">
+            <span>Total MRP</span>
+            <span id="bill-mrp" class="line-through">₹0</span>
+          </div>
+          <div class="flex justify-between text-emerald-600 font-bold">
+            <span>Lowest Price Savings</span>
+            <span id="bill-discount">- ₹0</span>
+          </div>
+          <div class="flex justify-between text-amber-700 font-bold">
+            <span>🎁 Assured Surprise Free Gift</span>
+            <span>FREE (₹0)</span>
+          </div>
+          <div class="flex justify-between text-slate-600">
+            <span>Delivery / Store Pickup</span>
+            <span class="text-emerald-600 font-bold">FREE (₹0)</span>
+          </div>
+          <div class="flex justify-between text-base sm:text-lg font-black text-slate-900 pt-2 border-t border-slate-200">
+            <span>Grand Total</span>
+            <span id="bill-total">₹0</span>
+          </div>
+        </div>
+
+        <button id="proceed-checkout-btn" class="w-full bg-brandCrimson hover:bg-red-700 text-white font-black text-sm sm:text-base py-3.5 rounded-2xl shadow-lg shadow-red-600/20 transition active:scale-95 flex items-center justify-center gap-2">
+          <span>Proceed to Online Order</span>
+          <i class="fa-solid fa-arrow-right"></i>
+        </button>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- PRODUCT QUICK VIEW MODAL                                              -->
+  <!-- ===================================================================== -->
+  <div id="quick-view-modal" class="hidden fixed inset-0 z-50 bg-slate-950/70 backdrop-blur-xs flex items-center justify-center p-4">
+    <div class="bg-white rounded-3xl max-w-lg w-full overflow-hidden shadow-2xl border border-slate-200">
+      <div class="flex items-center justify-between px-6 py-4 border-b border-slate-100">
+        <span id="qv-brand" class="text-xs font-black uppercase tracking-wider px-3 py-1 rounded-full bg-indigo-50 text-brandIndigo">BRAND</span>
+        <button id="close-qv-btn" class="p-2 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+      <div id="qv-body" class="p-6 space-y-4">
+        <!-- Populated dynamically -->
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- ONLINE CHECKOUT & DIGITAL RECEIPT MODAL                               -->
+  <!-- ===================================================================== -->
+  <div id="checkout-modal" class="hidden fixed inset-0 z-50 bg-slate-950/75 backdrop-blur-xs flex items-center justify-center p-3 sm:p-4 overflow-y-auto">
+    <div class="bg-white rounded-3xl max-w-xl w-full overflow-hidden shadow-2xl border border-slate-200 my-auto">
+      
+      <!-- Modal Header -->
+      <div class="px-6 py-4 bg-brandIndigo text-white flex items-center justify-between">
+        <div>
+          <h3 id="checkout-modal-title" class="font-display font-black text-lg">Complete Your Online Order</h3>
+          <p class="text-xs text-amber-300">Avni Mobile Solutions • Main Road Khureri, Murar, Gwalior</p>
+        </div>
+        <button id="close-checkout-btn" class="p-2 rounded-xl bg-white/10 hover:bg-white/20 text-white">
+          <i class="fa-solid fa-xmark text-lg"></i>
+        </button>
+      </div>
+
+      <!-- Step 1: Checkout Form -->
+      <form id="checkout-form" class="p-5 sm:p-6 space-y-4 max-h-[82vh] overflow-y-auto">
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+          <div>
+            <label class="block text-xs font-extrabold text-slate-700 mb-1">Full Name *</label>
+            <input type="text" id="cust-name" required placeholder="Apna Poora Naam" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-50 border border-slate-300 focus:border-brandIndigo text-sm outline-none" />
+          </div>
+          <div>
+            <label class="block text-xs font-extrabold text-slate-700 mb-1">Mobile / WhatsApp Number *</label>
+            <input type="tel" id="cust-phone" required pattern="[0-9]{10}" maxlength="10" placeholder="10-digit Mobile No." class="w-full px-3.5 py-2.5 rounded-xl bg-slate-50 border border-slate-300 focus:border-brandIndigo text-sm outline-none" />
+          </div>
+        </div>
+
+        <!-- Delivery Mode Selector -->
+        <div>
+          <label class="block text-xs font-extrabold text-slate-700 mb-1.5">Delivery Option *</label>
+          <div class="grid grid-cols-2 gap-2.5">
+            <label class="cursor-pointer">
+              <input type="radio" name="deliveryMode" value="Home Delivery (Gwalior / Courier)" checked class="peer sr-only" />
+              <div class="p-3 rounded-xl border-2 border-slate-200 peer-checked:border-brandIndigo peer-checked:bg-indigo-50/70 transition text-center">
+                <i class="fa-solid fa-truck-fast text-brandIndigo text-base mb-1"></i>
+                <p class="text-xs font-extrabold text-slate-900">Home Delivery</p>
+                <p class="text-[10px] text-slate-500">Same-Day Gwalior / Courier</p>
+              </div>
+            </label>
+            <label class="cursor-pointer">
+              <input type="radio" name="deliveryMode" value="Shop Pickup (Main Road Khureri, Murar)" class="peer sr-only" />
+              <div class="p-3 rounded-xl border-2 border-slate-200 peer-checked:border-brandIndigo peer-checked:bg-indigo-50/70 transition text-center">
+                <i class="fa-solid fa-store text-brandCrimson text-base mb-1"></i>
+                <p class="text-xs font-extrabold text-slate-900">Shop Pickup</p>
+                <p class="text-[10px] text-slate-500">Khureri, Murar Counter</p>
+              </div>
+            </label>
+          </div>
+        </div>
+
+        <!-- Address Field -->
+        <div id="address-wrapper">
+          <label class="block text-xs font-extrabold text-slate-700 mb-1">Complete Delivery Address *</label>
+          <textarea id="cust-address" rows="2" required placeholder="House/Colony, Landmark, Area, City, Pincode..." class="w-full px-3.5 py-2.5 rounded-xl bg-slate-50 border border-slate-300 focus:border-brandIndigo text-sm outline-none"></textarea>
+        </div>
+
+        <!-- Payment Method -->
+        <div>
+          <label class="block text-xs font-extrabold text-slate-700 mb-1.5">Payment Method *</label>
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-2">
+            <label class="cursor-pointer">
+              <input type="radio" name="paymentMethod" value="Cash on Delivery (COD)" checked class="peer sr-only" />
+              <div class="p-2.5 rounded-xl border-2 border-slate-200 peer-checked:border-emerald-600 peer-checked:bg-emerald-50 text-xs font-extrabold text-slate-800 text-center">
+                💵 Cash on Delivery
+              </div>
+            </label>
+            <label class="cursor-pointer">
+              <input type="radio" name="paymentMethod" value="UPI / QR Scan on Delivery" class="peer sr-only" />
+              <div class="p-2.5 rounded-xl border-2 border-slate-200 peer-checked:border-emerald-600 peer-checked:bg-emerald-50 text-xs font-extrabold text-slate-800 text-center">
+                📱 UPI / PhonePe / GPay
+              </div>
+            </label>
+            <label class="cursor-pointer">
+              <input type="radio" name="paymentMethod" value="Pay at Shop Counter" class="peer sr-only" />
+              <div class="p-2.5 rounded-xl border-2 border-slate-200 peer-checked:border-emerald-600 peer-checked:bg-emerald-50 text-xs font-extrabold text-slate-800 text-center">
+                🏪 Pay at Shop
+              </div>
+            </label>
+          </div>
+        </div>
+
+        <!-- Mini Order Summary -->
+        <div class="bg-slate-100 rounded-2xl p-3.5 flex items-center justify-between border border-slate-200">
+          <div>
+            <p class="text-xs font-bold text-slate-600">Payable Amount (<span id="checkout-item-count">0</span> Items + Free Gift)</p>
+            <p class="text-[11px] text-emerald-700 font-bold">100% Original Sealed Box Delivery</p>
+          </div>
+          <span id="checkout-payable" class="text-xl font-black text-slate-900">₹0</span>
+        </div>
+
+        <button type="submit" class="w-full bg-emerald-600 hover:bg-emerald-700 text-white font-black text-sm sm:text-base py-3.5 rounded-2xl shadow-lg transition active:scale-95 flex items-center justify-center gap-2">
+          <i class="fa-solid fa-circle-check"></i>
+          <span>Confirm Order & Generate Receipt</span>
+        </button>
+      </form>
+
+      <!-- Step 2: Digital Order Receipt & Instant WhatsApp Dispatch -->
+      <div id="order-receipt-view" class="hidden p-5 sm:p-6 space-y-4 max-h-[84vh] overflow-y-auto">
+        <div class="bg-emerald-50 border border-emerald-200 rounded-2xl p-4 text-center">
+          <div class="w-12 h-12 rounded-full bg-emerald-500 text-white flex items-center justify-center text-xl mx-auto mb-2 shadow">
+            <i class="fa-solid fa-check"></i>
+          </div>
+          <h4 class="font-display font-black text-lg text-emerald-950">Order Confirmed!</h4>
+          <p class="text-xs text-emerald-800 mt-0.5">Order ID: <strong id="receipt-order-id" class="font-mono">AMS-2026-0000</strong></p>
+        </div>
+
+        <!-- Structured Invoice Box -->
+        <div id="receipt-details-box" class="bg-slate-50 border border-slate-200 rounded-2xl p-4 text-xs space-y-2.5 font-medium text-slate-700">
+          <!-- Populated dynamically -->
+        </div>
+
+        <div class="space-y-2.5 pt-1">
+          <a id="send-whatsapp-order-btn" href="#" target="_blank" rel="noopener" class="w-full inline-flex items-center justify-center gap-2 bg-emerald-500 hover:bg-emerald-600 text-slate-950 font-black text-sm py-3.5 px-4 rounded-2xl shadow-lg transition">
+            <i class="fa-brands fa-whatsapp text-xl"></i>
+            <span>Send Order Receipt on WhatsApp (+91 9926295109)</span>
+          </a>
+          <button id="continue-shopping-btn" class="w-full bg-slate-100 hover:bg-slate-200 text-slate-800 font-bold text-xs py-3 rounded-xl transition">
+            Continue Shopping
+          </button>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- SHOP OWNER RATE & STOCK EDITOR MODAL                                  -->
+  <!-- ===================================================================== -->
+  <div id="admin-modal" class="hidden fixed inset-0 z-50 bg-slate-950/75 backdrop-blur-xs flex items-center justify-center p-3 sm:p-4">
+    <div class="bg-white rounded-3xl max-w-3xl w-full overflow-hidden shadow-2xl border border-slate-200 flex flex-col max-h-[88vh]">
+      
+      <div class="px-6 py-4 bg-slate-900 text-white flex items-center justify-between">
+        <div>
+          <h3 class="font-display font-black text-base sm:text-lg text-amber-400">
+            <i class="fa-solid fa-sliders mr-1.5"></i> Shop Owner Rate & Product Manager
+          </h3>
+          <p class="text-[11px] text-slate-300">Kisi bhi product ka Offer Rate (₹) ya MRP badlein — changes turant website par save honge.</p>
+        </div>
+        <button id="close-admin-btn" class="p-2 rounded-xl bg-white/10 hover:bg-white/20 text-white">
+          <i class="fa-solid fa-xmark text-lg"></i>
+        </button>
+      </div>
+
+      <div class="p-4 sm:p-6 overflow-y-auto space-y-6 flex-1">
+        <!-- Quick Add New Product Form -->
+        <form id="add-product-form" class="bg-amber-50/70 border border-amber-200 rounded-2xl p-4 space-y-3">
+          <h4 class="text-xs font-black uppercase tracking-wider text-amber-900">+ Naya Product Website Par Add Karein</h4>
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-2.5">
+            <input type="text" id="new-prod-name" required placeholder="Product Name (e.g. iPhone 15 Cover)" class="px-3 py-2 rounded-xl bg-white border border-amber-300 text-xs font-semibold outline-none" />
+            <input type="text" id="new-prod-brand" required placeholder="Brand (e.g. boAt / Apple)" class="px-3 py-2 rounded-xl bg-white border border-amber-300 text-xs font-semibold outline-none" />
+            <select id="new-prod-cat" class="px-3 py-2 rounded-xl bg-white border border-amber-300 text-xs font-semibold outline-none">
+              <option value="speakers">Speakers</option>
+              <option value="earbuds">Earbuds & Earphones</option>
+              <option value="powerbanks">Power Banks</option>
+              <option value="creators">Tripods & Mics</option>
+              <option value="chargers">Chargers & Cables</option>
+            </select>
+            <div class="flex gap-2">
+              <input type="number" id="new-prod-price" required min="1" placeholder="Offer ₹" class="w-1/2 px-3 py-2 rounded-xl bg-white border border-amber-300 text-xs font-semibold outline-none" />
+              <input type="number" id="new-prod-mrp" required min="1" placeholder="MRP ₹" class="w-1/2 px-3 py-2 rounded-xl bg-white border border-amber-300 text-xs font-semibold outline-none" />
+            </div>
+          </div>
+          <div class="flex flex-col sm:flex-row gap-2.5">
+            <input type="text" id="new-prod-specs" required placeholder="Short Features / Specs (e.g. Fast Charging, 1 Year Warranty)" class="flex-1 px-3 py-2 rounded-xl bg-white border border-amber-300 text-xs font-semibold outline-none" />
+            <button type="submit" class="px-5 py-2 rounded-xl bg-brandIndigo hover:bg-indigo-950 text-white text-xs font-extrabold shrink-0">
+              Add Product
+            </button>
+          </div>
+        </form>
+
+        <!-- Existing Products Rate Table -->
+        <div class="space-y-2.5" id="admin-products-list">
+          <!-- Populated dynamically -->
+        </div>
+      </div>
+
+      <div class="px-6 py-3.5 bg-slate-100 border-t border-slate-200 flex items-center justify-between">
+        <button id="reset-default-rates-btn" class="text-xs font-bold text-rose-600 hover:underline">
+          Reset Default Prices
+        </button>
+        <button id="save-admin-done-btn" class="px-6 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-black shadow">
+          Done & Apply Rates
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification Banner -->
+  <div id="toast-box" class="hidden fixed top-20 right-4 z-50 bg-slate-900 text-white text-xs font-bold px-4 py-3 rounded-xl shadow-xl border border-amber-400/40 flex items-center gap-2">
+    <i class="fa-solid fa-circle-check text-emerald-400"></i>
+    <span id="toast-message">Added to cart</span>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- APPLICATION LOGIC                                                     -->
+  <!-- ===================================================================== -->
+  <script>
+    // Default Catalog with Realistic Indian Market Lowest Rates (₹)
+    const DEFAULT_PRODUCTS = [
+      {
+        id: 'p1',
+        name: 'boAt Stone Vibe 25W Portable RGB Bluetooth Speaker',
+        brand: 'boAt',
+        category: 'speakers',
+        price: 2499,
+        mrp: 5990,
+        rating: '4.9',
+        reviews: 342,
+        badge: 'Bestseller • RGB LED',
+        specs: '25W boAt Signature Sound • TWS for 2X Power • Multi-Color RGB LEDs • 10Hr Playback',
+        visualType: 'speaker-rgb'
+      },
+      {
+        id: 'p2',
+        name: 'boAt EnergyShroom PB331 MagnaCharge 10000mAh Magnetic Wireless Power Bank',
+        brand: 'boAt',
+        category: 'powerbanks',
+        price: 1399,
+        mrp: 3999,
+        rating: '4.8',
+        reviews: 218,
+        badge: 'MagSafe Wireless',
+        specs: '10000mAh • 15W Magnetic Wireless + 22.5W 2-Way Wired Fast Charging • Free Magnetic Ring',
+        visualType: 'powerbank-mag'
+      },
+      {
+        id: 'p3',
+        name: 'boAt EnergyShroom PB400 Lite 20000mAh Power Bank',
+        brand: 'boAt',
+        category: 'powerbanks',
+        price: 1199,
+        mrp: 3499,
+        rating: '4.8',
+        reviews: 410,
+        badge: '20000mAh Mega',
+        specs: '22.5W Fast Charging • 2x Input & 3x Output Ports • Heavy Multi-Device Backup',
+        visualType: 'powerbank-slim'
+      },
+      {
+        id: 'p4',
+        name: 'boAt EnergyShroom PB300 Lite 10000mAh Power Bank',
+        brand: 'boAt',
+        category: 'powerbanks',
+        price: 749,
+        mrp: 2499,
+        rating: '4.7',
+        reviews: 295,
+        badge: '70% OFF Deal',
+        specs: '10000mAh Compact Body • 22.5W 2-Way Fast Charging • 2x Input & 3x Output Ports',
+        visualType: 'powerbank-slim'
+      },
+      {
+        id: 'p5',
+        name: 'Portronics Power Shutter Air 10K Wireless Magnetic Slim Powerbank',
+        brand: 'Portronics',
+        category: 'powerbanks',
+        price: 1299,
+        mrp: 3499,
+        rating: '4.8',
+        reviews: 176,
+        badge: 'In-Built Type-C',
+        specs: '10000mAh • 22.5W Total Output • Magnetic Wireless Charging + Built-In Type-C Cable',
+        visualType: 'powerbank-mag'
+      },
+      {
+        id: 'p6',
+        name: 'Noise Pop Buds Truly Wireless Earbuds (Dual Tone)',
+        brand: 'Noise',
+        category: 'earbuds',
+        price: 899,
+        mrp: 2999,
+        rating: '4.9',
+        reviews: 520,
+        badge: '50-Hr Playtime',
+        specs: 'Quad Mic ENC • Up to 50-Hour Playtime • 10mm Dynamic Driver • Designed in India',
+        visualType: 'earbuds-dual'
+      },
+      {
+        id: 'p7',
+        name: 'Noise Lilac Pop Truly Wireless Earbuds',
+        brand: 'Noise',
+        category: 'earbuds',
+        price: 849,
+        mrp: 2999,
+        rating: '4.7',
+        reviews: 184,
+        badge: 'Trending Color',
+        specs: 'Dual-Tone Lilac & Mint Finish • Clear Calling • Ultra-Low Latency • Fast Charge',
+        visualType: 'earbuds-lilac'
+      },
+      {
+        id: 'p8',
+        name: 'boAt Airdopes 131 Gen 2 TWS Earbuds',
+        brand: 'boAt',
+        category: 'earbuds',
+        price: 799,
+        mrp: 2990,
+        rating: '4.8',
+        reviews: 640,
+        badge: '70 Hrs Battery',
+        specs: '70 Hours Total Playtime • 13mm Drivers • Dual Mics with ENx™ Technology',
+        visualType: 'earbuds-black'
+      },
+      {
+        id: 'p9',
+        name: 'boAt Airdopes 219 TWS Earbuds',
+        brand: 'boAt',
+        category: 'earbuds',
+        price: 899,
+        mrp: 2990,
+        rating: '4.8',
+        reviews: 230,
+        badge: 'Quad Mic ENx',
+        specs: 'Up to 40 Hours Playback • Quad Mics ENx™ Calling • ASAP™ Fast Charge',
+        visualType: 'earbuds-black'
+      },
+      {
+        id: 'p10',
+        name: 'boAt Airdopes 212 TWS Earbuds',
+        brand: 'boAt',
+        category: 'earbuds',
+        price: 849,
+        mrp: 2990,
+        rating: '4.7',
+        reviews: 165,
+        badge: '45ms Gaming Mode',
+        specs: '45ms Low Latency Beast Mode • Dual Mics with ENx™ Calling • Sleek Peach/Black Case',
+        visualType: 'earbuds-peach'
+      },
+      {
+        id: 'p11',
+        name: 'boAt Bassheads 212L Wired Earphones',
+        brand: 'boAt',
+        category: 'earbuds',
+        price: 299,
+        mrp: 999,
+        rating: '4.7',
+        reviews: 490,
+        badge: 'Lowest Price',
+        specs: '10mm Dynamic Drivers • boAt Signature Sound • Hawk-Inspired Ergonomic Design',
+        visualType: 'wired'
+      },
+      {
+        id: 'p12',
+        name: 'Digitek DTR-550LT Lightweight DV Camera & Mobile Tripod',
+        brand: 'Digitek',
+        category: 'creators',
+        price: 1249,
+        mrp: 2495,
+        rating: '4.9',
+        reviews: 312,
+        badge: 'Reels & Studio',
+        specs: '5.57 Feet (1700mm) Max Height • 5 Kg Load Capacity • Portable & Sturdy Aluminum Body',
+        visualType: 'tripod'
+      },
+      {
+        id: 'p13',
+        name: 'Zebronics Zeb-Wavlet 50 Wireless Mic with Charging Case',
+        brand: 'Zebronics',
+        category: 'creators',
+        price: 999,
+        mrp: 2499,
+        rating: '4.8',
+        reviews: 198,
+        badge: 'Dual Mic + iPhone Pin',
+        specs: 'Dual Wireless Collar Mics + Charging Case + Type-C to Lightning Converter Included',
+        visualType: 'mic'
+      },
+      {
+        id: 'p14',
+        name: 'Zebronics BT2750RUF 4.1 Multimedia Tower Speaker',
+        brand: 'Zebronics',
+        category: 'speakers',
+        price: 2799,
+        mrp: 5499,
+        rating: '4.8',
+        reviews: 154,
+        badge: 'Home Theatre Bass',
+        specs: '4.1 Channel Heavy Bass • Bluetooth / USB / FM / Remote Control • LED Display',
+        visualType: 'speaker-tower'
+      },
+      {
+        id: 'p15',
+        name: 'Fast 25W/33W Type-C PD Charger + Braided Cable Combo',
+        brand: 'Original',
+        category: 'chargers',
+        price: 399,
+        mrp: 1199,
+        rating: '4.8',
+        reviews: 412,
+        badge: 'Combo Deal',
+        specs: 'Super Fast PD Charging Adapter + Heavy-Duty Braided Type-C Cable • 1-Year Warranty',
+        visualType: 'charger'
+      }
+    ];
+
+    const STORAGE_PRODUCTS_KEY = 'avni_mobile_products_v1';
+    const STORAGE_CART_KEY = 'avni_mobile_cart_v1';
+    const SHOP_WHATSAPP = '919926295109';
+
+    // Load products from localStorage or fallback to defaults
+    let products = JSON.parse(localStorage.getItem(STORAGE_PRODUCTS_KEY)) || [...DEFAULT_PRODUCTS];
+    let cart = JSON.parse(localStorage.getItem(STORAGE_CART_KEY)) || {};
+    let activeCategory = 'all';
+    let searchQuery = '';
+    let sortBy = 'featured';
+
+    // Helper: Format Indian Rupees
+    function formatINR(num) {
+      return '₹' + Number(num).toLocaleString('en-IN');
+    }
+
+    // Helper: Calculate Discount Percentage
+    function calcDiscountPct(price, mrp) {
+      if (!mrp || mrp <= price) return 0;
+      return Math.round(((mrp - price) / mrp) * 100);
+    }
+
+    // Helper: Crisp SVG Product Artwork (Zero external image dependency)
+    function getProductSVG(type) {
+      switch (type) {
+        case 'speaker-rgb':
+          return `
+            <svg viewBox="0 0 140 120" class="w-28 h-24 drop-shadow-md">
+              <defs>
+                <linearGradient id="rgbGlow" x1="0%" y1="0%" x2="100%" y2="0%">
+                  <stop offset="0%" stop-color="#06B6D4"/>
+                  <stop offset="50%" stop-color="#A855F7"/>
+                  <stop offset="100%" stop-color="#F43F5E"/>
+                </linearGradient>
+              </defs>
+              <path d="M58 24 C58 10, 82 10, 82 24" fill="none" stroke="#991B1B" stroke-width="5" stroke-linecap="round"/>
+              <circle cx="70" cy="64" r="40" fill="#1E293B"/>
+              <path d="M33 78 A40 40 0 0 0 107 78 Z" fill="url(#rgbGlow)"/>
+              <text x="70" y="56" text-anchor="middle" fill="#CBD5E1" font-size="11" font-weight="800" font-family="sans-serif">boAt</text>
+            </svg>`;
+        case 'speaker-tower':
+          return `
+            <svg viewBox="0 0 140 120" class="w-28 h-24 drop-shadow-md">
+              <rect x="34" y="16" width="38" height="88" rx="6" fill="#0F172A"/>
+              <circle cx="53" cy="42" r="11" fill="#1E293B" stroke="#F59E0B" stroke-width="2.5"/>
+              <circle cx="53" cy="76" r="14" fill="#1E293B" stroke="#F59E0B" stroke-width="2.5"/>
+              <rect x="78" y="34" width="26" height="70" rx="5" fill="#1E293B"/>
+              <circle cx="91" cy="54" r="7" fill="#0F172A" stroke="#F59E0B" stroke-width="2"/>
+              <circle cx="91" cy="80" r="7" fill="#0F172A" stroke="#F59E0B" stroke-width="2"/>
+            </svg>`;
+        case 'powerbank-mag':
+          return `
+            <svg viewBox="0 0 140 120" class="w-28 h-24 drop-shadow-md">
+              <rect x="44" y="14" width="52" height="92" rx="12" fill="#1E293B" stroke="#334155" stroke-width="2"/>
+              <circle cx="70" cy="50" r="18" fill="none" stroke="#38BDF8" stroke-width="3"/>
+              <path d="M72 41 L65 51 L71 51 L68 59 L75 49 L69 49 Z" fill="#FBBF24"/>
+              <rect x="64" y="75" width="12" height="18" rx="6" fill="#0F172A"/>
+            </svg>`;
+        case 'powerbank-slim':
+          return `
+            <svg viewBox="0 0 140 120" class="w-28 h-24 drop-shadow-md">
+              <rect x="46" y="12" width="48" height="96" rx="10" fill="#0F172A"/>
+              <rect x="46" y="12" width="48" height="18" rx="6" fill="#334155"/>
+              <circle cx="60" cy="21" r="2" fill="#34D399"/>
+              <circle cx="67" cy="21" r="2" fill="#34D399"/>
+              <circle cx="74" cy="21" r="2" fill="#34D399"/>
+              <circle cx="81" cy="21" r="2" fill="#34D399"/>
+              <text x="70" y="65" text-anchor="middle" fill="#F8FAFC" font-size="12" font-weight="800" font-family="sans-serif">22.5W</text>
+              <text x="70" y="80" text-anchor="middle" fill="#94A3B8" font-size="8" font-weight="700" font-family="sans-serif">FAST CHARGE</text>
+            </svg>`;
+        case 'earbuds-dual':
+        case 'earbuds-lilac':
+        case 'earbuds-peach':
+        case 'earbuds-black':
+          const caseColor = type === 'earbuds-lilac' ? '#6D28D9' : type === 'earbuds-peach' ? '#EA580C' : type === 'earbuds-dual' ? '#0F766E' : '#1E293B';
+          const innerColor = type === 'earbuds-lilac' ? '#5EEAD4' : type === 'earbuds-peach' ? '#FDBA74' : type === 'earbuds-dual' ? '#FB923C' : '#334155';
+          return `
+            <svg viewBox="0 0 140 120" class="w-28 h-24 drop-shadow-md">
+              <rect x="38" y="34" width="64" height="62" rx="22" fill="${caseColor}"/>
+              <path d="M38 56 Q70 72 102 56 L102 74 Q102 96 80 96 L60 96 Q38 96 38 74 Z" fill="${innerColor}" opacity="0.9"/>
+              <rect x="52" y="24" width="11" height="34" rx="5.5" fill="#F8FAFC" stroke="#0F172A" stroke-width="1.5"/>
+              <rect x="77" y="24" width="11" height="34" rx="5.5" fill="#F8FAFC" stroke="#0F172A" stroke-width="1.5"/>
+            </svg>`;
+        case 'wired':
+          return `
+            <svg viewBox="0 0 140 120" class="w-28 h-24 drop-shadow-md">
+              <path d="M48 45 C48 95, 92 95, 92 45" fill="none" stroke="#1E293B" stroke-width="4" stroke-linecap="round"/>
+              <circle cx="48" cy="40" r="12" fill="#0F172A"/>
+              <circle cx="48" cy="40" r="5" fill="#EF4444"/>
+              <circle cx="92" cy="40" r="12" fill="#0F172A"/>
+              <circle cx="92" cy="40" r="5" fill="#EF4444"/>
+              <rect x="66" y="82" width="8" height="22" rx="3" fill="#334155"/>
+            </svg>`;
+        case 'tripod':
+          return `
+            <svg viewBox="0 0 140 120" class="w-28 h-24 drop-shadow-md">
+              <rect x="56" y="14" width="28" height="14" rx="3" fill="#F59E0B"/>
+              <rect x="66" y="28" width="8" height="24" fill="#1E293B"/>
+              <line x1="70" y1="46" x2="36" y2="106" stroke="#0F172A" stroke-width="5" stroke-linecap="round"/>
+              <line x1="70" y1="46" x2="70" y2="108" stroke="#334155" stroke-width="5" stroke-linecap="round"/>
+              <line x1="70" y1="46" x2="104" y2="106" stroke="#0F172A" stroke-width="5" stroke-linecap="round"/>
+            </svg>`;
+        case 'mic':
+          return `
+            <svg viewBox="0 0 140 120" class="w-28 h-24 drop-shadow-md">
+              <rect x="36" y="48" width="68" height="52" rx="14" fill="#1E293B"/>
+              <rect x="46" y="24" width="14" height="32" rx="6" fill="#0F172A" stroke="#38BDF8" stroke-width="1.5"/>
+              <rect x="63" y="24" width="14" height="32" rx="6" fill="#0F172A" stroke="#38BDF8" stroke-width="1.5"/>
+              <rect x="80" y="28" width="14" height="28" rx="4" fill="#334155"/>
+              <text x="70" y="80" text-anchor="middle" fill="#94A3B8" font-size="8" font-weight="800" font-family="sans-serif">WIRELESS MIC</text>
+            </svg>`;
+        default:
+          return `
+            <svg viewBox="0 0 140 120" class="w-28 h-24 drop-shadow-md">
+              <rect x="44" y="26" width="52" height="58" rx="10" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="2"/>
+              <rect x="56" y="12" width="6" height="14" rx="2" fill="#94A3B8"/>
+              <rect x="78" y="12" width="6" height="14" rx="2" fill="#94A3B8"/>
+              <path d="M72 42 L64 56 L71 56 L68 68 L77 53 L70 53 Z" fill="#F59E0B"/>
+              <path d="M44 96 Q70 112 96 96" fill="none" stroke="#1E293B" stroke-width="5" stroke-linecap="round"/>
+            </svg>`;
+      }
+    }
+
+    // Show temporary toast feedback
+    let toastTimer;
+    function showToast(msg) {
+      const box = document.getElementById('toast-box');
+      document.getElementById('toast-message').textContent = msg;
+      box.classList.remove('hidden');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => box.classList.add('hidden'), 2400);
+    }
+
+    // Save Cart & Update UI Badges
+    function saveCart() {
+      localStorage.setItem(STORAGE_CART_KEY, JSON.stringify(cart));
+      updateCartUI();
+    }
+
+    function getCartTotals() {
+      let count = 0;
+      let totalMrp = 0;
+      let totalPayable = 0;
+
+      Object.entries(cart).forEach(([id, qty]) => {
+        const prod = products.find(p => p.id === id);
+        if (prod && qty > 0) {
+          count += qty;
+          totalMrp += prod.mrp * qty;
+          totalPayable += prod.price * qty;
+        }
+      });
+
+      return {
+        count,
+        totalMrp,
+        totalPayable,
+        savings: Math.max(0, totalMrp - totalPayable)
+      };
+    }
+
+    function addToCart(id, silent = false) {
+      cart[id] = (cart[id] || 0) + 1;
+      saveCart();
+      renderCatalog();
+      if (!silent) {
+        const prod = products.find(p => p.id === id);
+        if (prod) showToast(`Added "${prod.brand}" item to Cart!`);
+      }
+    }
+
+    function updateQty(id, delta) {
+      if (!cart[id]) return;
+      cart[id] += delta;
+      if (cart[id] <= 0) {
+        delete cart[id];
+      }
+      saveCart();
+      renderCatalog();
+    }
+
+    // Render Product Grid
+    function renderCatalog() {
+      const grid = document.getElementById('products-grid');
+      const emptyState = document.getElementById('empty-state');
+      const subtitle = document.getElementById('results-subtitle');
+
+      let filtered = products.filter(p => {
+        const matchCat = activeCategory === 'all' || p.category === activeCategory;
+        const q = searchQuery.toLowerCase().trim();
+        const matchSearch = !q ||
+          p.name.toLowerCase().includes(q) ||
+          p.brand.toLowerCase().includes(q) ||
+          p.specs.toLowerCase().includes(q);
+        return matchCat && matchSearch;
+      });
+
+      // Apply Sorting
+      if (sortBy === 'price-low') {
+        filtered.sort((a, b) => a.price - b.price);
+      } else if (sortBy === 'price-high') {
+        filtered.sort((a, b) => b.price - a.price);
+      } else if (sortBy === 'discount') {
+        filtered.sort((a, b) => calcDiscountPct(b.price, b.mrp) - calcDiscountPct(a.price, a.mrp));
+      }
+
+      subtitle.textContent = `Showing ${filtered.length} original products • Lowest Price + Free Gift`;
+
+      if (filtered.length === 0) {
+        grid.innerHTML = '';
+        emptyState.classList.remove('hidden');
+        return;
+      }
+
+      emptyState.classList.add('hidden');
+      grid.innerHTML = filtered.map(prod => {
+        const disc = calcDiscountPct(prod.price, prod.mrp);
+        const qtyInCart = cart[prod.id] || 0;
+
+        const actionArea = qtyInCart > 0
+          ? `
+            <div class="flex items-center justify-between bg-indigo-50 border-2 border-brandIndigo rounded-xl px-2 py-1.5">
+              <button onclick="updateQty('${prod.id}', -1)" class="w-8 h-8 rounded-lg bg-white text-brandIndigo font-black shadow-xs hover:bg-slate-100">−</button>
+              <span class="text-sm font-black text-brandIndigo">${qtyInCart} in Cart</span>
+              <button onclick="updateQty('${prod.id}', 1)" class="w-8 h-8 rounded-lg bg-brandIndigo text-white font-black shadow-xs hover:bg-indigo-950">+</button>
+            </div>
+          `
+          : `
+            <button onclick="addToCart('${prod.id}')" class="w-full py-2.5 px-3 rounded-xl bg-amber-400 hover:bg-amber-300 text-slate-950 font-black text-xs transition active:scale-95 flex items-center justify-center gap-1.5 shadow-xs">
+              <i class="fa-solid fa-cart-plus"></i>
+              <span>Add to Cart</span>
+            </button>
+          `;
+
+        return `
+          <article class="bg-white rounded-2xl border border-slate-200/90 hover:border-brandIndigo/40 hover:shadow-xl transition duration-200 flex flex-col justify-between overflow-hidden group">
+            <div>
+              <!-- Top Visual Stage -->
+              <div onclick="openQuickView('${prod.id}')" class="cursor-pointer relative bg-gradient-to-b from-slate-100 to-slate-50 p-5 flex items-center justify-center border-b border-slate-100">
+                ${disc > 0 ? `<span class="absolute top-3 left-3 bg-brandCrimson text-white text-[10px] font-black px-2.5 py-1 rounded-lg shadow-xs">${disc}% OFF</span>` : ''}
+                <span class="absolute top-3 right-3 bg-white/90 text-slate-700 text-[10px] font-extrabold px-2.5 py-1 rounded-lg border border-slate-200">${prod.brand}</span>
+                <div class="transform group-hover:scale-105 transition duration-200">
+                  ${getProductSVG(prod.visualType)}
+                </div>
+                <span class="absolute bottom-2.5 right-2.5 text-[10px] font-bold text-brandIndigo bg-indigo-50 px-2 py-0.5 rounded-md opacity-0 group-hover:opacity-100 transition">
+                  Quick View
+                </span>
+              </div>
+
+              <!-- Card Content -->
+              <div class="p-4 space-y-2">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="text-[10px] font-extrabold uppercase tracking-wider text-brandIndigo bg-indigo-50 px-2 py-0.5 rounded-md">${prod.badge}</span>
+                  <span class="inline-flex items-center gap-1 text-[11px] font-extrabold text-emerald-700 bg-emerald-50 px-2 py-0.5 rounded-md">
+                    ${prod.rating} <i class="fa-solid fa-star text-[9px]"></i> (${prod.reviews})
+                  </span>
+                </div>
+
+                <h3 onclick="openQuickView('${prod.id}')" class="cursor-pointer font-display font-extrabold text-sm sm:text-[15px] text-slate-900 leading-snug line-clamp-2 hover:text-brandCrimson transition">
+                  ${prod.name}
+                </h3>
+
+                <p class="text-[11px] text-slate-500 line-clamp-2 leading-relaxed">
+                  ${prod.specs}
+                </p>
+
+                <!-- Pricing Block -->
+                <div class="pt-1">
+                  <div class="flex items-baseline gap-2">
+                    <span class="font-display text-xl font-black text-slate-900">${formatINR(prod.price)}</span>
+                    <span class="text-xs text-slate-400 line-through font-semibold">${formatINR(prod.mrp)}</span>
+                  </div>
+                  <p class="text-[11px] font-bold text-emerald-600 mt-0.5">
+                    <i class="fa-solid fa-gift text-brandCrimson mr-1"></i>Free Gift Included • Save ${formatINR(prod.mrp - prod.price)}
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Card Action Buttons -->
+            <div class="px-4 pb-4 pt-1 grid grid-cols-2 gap-2">
+              <div>${actionArea}</div>
+              <button onclick="buyNow('${prod.id}')" class="w-full py-2.5 px-3 rounded-xl bg-brandIndigo hover:bg-indigo-950 text-white font-extrabold text-xs transition active:scale-95 flex items-center justify-center gap-1.5">
+                <i class="fa-solid fa-bolt text-amber-400"></i>
+                <span>Buy Now</span>
+              </button>
+            </div>
+          </article>
+        `;
+      }).join('');
+    }
+
+    // Update Cart Drawer & Sticky Counters
+    function updateCartUI() {
+      const totals = getCartTotals();
+      document.getElementById('header-cart-count').textContent = totals.count;
+      document.getElementById('bill-mrp').textContent = formatINR(totals.totalMrp);
+      document.getElementById('bill-discount').textContent = `- ${formatINR(totals.savings)}`;
+      document.getElementById('bill-total').textContent = formatINR(totals.totalPayable);
+
+      // Mobile sticky bar
+      const stickyBar = document.getElementById('mobile-sticky-cart');
+      if (totals.count > 0) {
+        stickyBar.classList.remove('hidden');
+        document.getElementById('sticky-cart-items').textContent = `${totals.count} Item${totals.count > 1 ? 's' : ''} + Free Gift`;
+        document.getElementById('sticky-cart-total').textContent = formatINR(totals.totalPayable);
+      } else {
+        stickyBar.classList.add('hidden');
+      }
+
+      // Render cart drawer items
+      const container = document.getElementById('cart-items-container');
+      const footer = document.getElementById('cart-footer');
+
+      if (totals.count === 0) {
+        footer.classList.add('hidden');
+        container.innerHTML = `
+          <div class="h-full flex flex-col items-center justify-center text-center py-12 px-4">
+            <div class="w-16 h-16 rounded-2xl bg-slate-200/70 text-slate-400 flex items-center justify-center text-2xl mb-3">
+              <i class="fa-solid fa-cart-arrow-down"></i>
+            </div>
+            <h4 class="font-display font-extrabold text-slate-800 text-base">Aapka Cart Khali Hai</h4>
+            <p class="text-xs text-slate-500 mt-1 max-w-xs">Lowest price deals aur free gift paane ke liye products add karein!</p>
+            <button onclick="closeCartDrawer()" class="mt-4 px-5 py-2.5 rounded-xl bg-brandIndigo text-white text-xs font-extrabold">
+              Browse Products
+            </button>
+          </div>
+        `;
+        return;
+      }
+
+      footer.classList.remove('hidden');
+      container.innerHTML = Object.entries(cart).map(([id, qty]) => {
+        const prod = products.find(p => p.id === id);
+        if (!prod) return '';
+        return `
+          <div class="bg-white p-3.5 rounded-2xl border border-slate-200 flex items-center justify-between gap-3 shadow-xs">
+            <div class="flex-1 min-w-0">
+              <span class="text-[10px] font-extrabold text-brandIndigo uppercase">${prod.brand}</span>
+              <h5 class="text-xs sm:text-sm font-extrabold text-slate-900 truncate">${prod.name}</h5>
+              <div class="flex items-center gap-2 mt-1">
+                <span class="text-sm font-black text-slate-900">${formatINR(prod.price * qty)}</span>
+                <span class="text-[11px] text-slate-400 line-through">${formatINR(prod.mrp * qty)}</span>
+              </div>
+            </div>
+
+            <div class="flex items-center gap-1.5 bg-slate-100 p-1 rounded-xl border border-slate-200">
+              <button onclick="updateQty('${prod.id}', -1)" class="w-7 h-7 rounded-lg bg-white text-slate-800 font-black text-xs shadow-xs">−</button>
+              <span class="w-6 text-center text-xs font-black text-slate-900">${qty}</span>
+              <button onclick="updateQty('${prod.id}', 1)" class="w-7 h-7 rounded-lg bg-brandIndigo text-white font-black text-xs shadow-xs">+</button>
+            </div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    // Quick View Modal
+    function openQuickView(id) {
+      const prod = products.find(p => p.id === id);
+      if (!prod) return;
+      const disc = calcDiscountPct(prod.price, prod.mrp);
+      document.getElementById('qv-brand').textContent = `${prod.brand} • 100% ORIGINAL`;
+      document.getElementById('qv-body').innerHTML = `
+        <div class="bg-slate-100 rounded-2xl p-6 flex items-center justify-center">
+          ${getProductSVG(prod.visualType)}
+        </div>
+        <div>
+          <h3 class="font-display text-lg sm:text-xl font-black text-slate-900">${prod.name}</h3>
+          <p class="text-xs sm:text-sm text-slate-600 mt-2 leading-relaxed">${prod.specs}</p>
+        </div>
+        <div class="bg-amber-50 border border-amber-200 rounded-2xl p-3.5 flex items-center justify-between">
+          <div>
+            <span class="text-[11px] font-extrabold text-amber-800 uppercase">India Ki Lowest Price</span>
+            <div class="flex items-baseline gap-2 mt-0.5">
+              <span class="font-display text-2xl font-black text-slate-900">${formatINR(prod.price)}</span>
+              <span class="text-xs text-slate-400 line-through">${formatINR(prod.mrp)}</span>
+              <span class="text-xs font-black text-emerald-600">(${disc}% OFF)</span>
+            </div>
+          </div>
+          <span class="text-[11px] font-black bg-brandCrimson text-white px-3 py-1.5 rounded-xl">🎁 + Free Gift</span>
+        </div>
+        <div class="grid grid-cols-2 gap-3 pt-1">
+          <button onclick="addToCart('${prod.id}'); closeQuickView();" class="py-3 rounded-xl bg-amber-400 hover:bg-amber-300 text-slate-950 font-black text-xs sm:text-sm">
+            <i class="fa-solid fa-cart-plus mr-1.5"></i> Add to Cart
+          </button>
+          <button onclick="closeQuickView(); buyNow('${prod.id}');" class="py-3 rounded-xl bg-brandIndigo hover:bg-indigo-950 text-white font-black text-xs sm:text-sm">
+            <i class="fa-solid fa-bolt text-amber-400 mr-1.5"></i> Buy Now
+          </button>
+        </div>
+      `;
+      document.getElementById('quick-view-modal').classList.remove('hidden');
+    }
+
+    function closeQuickView() {
+      document.getElementById('quick-view-modal').classList.add('hidden');
+    }
+
+    // Buy Now direct flow
+    function buyNow(id) {
+      if (!cart[id]) {
+        addToCart(id, true);
+      }
+      openCheckoutModal();
+    }
+
+    // Drawer & Modal Controls
+    function openCartDrawer() {
+      updateCartUI();
+      document.getElementById('cart-drawer-backdrop').classList.remove('hidden');
+    }
+    function closeCartDrawer() {
+      document.getElementById('cart-drawer-backdrop').classList.add('hidden');
+    }
+
+    function openCheckoutModal() {
+      closeCartDrawer();
+      const totals = getCartTotals();
+      if (totals.count === 0) return;
+
+      document.getElementById('checkout-modal-title').textContent = 'Complete Your Online Order';
+      document.getElementById('checkout-form').classList.remove('hidden');
+      document.getElementById('order-receipt-view').classList.add('hidden');
+      document.getElementById('checkout-item-count').textContent = totals.count;
+      document.getElementById('checkout-payable').textContent = formatINR(totals.totalPayable);
+      document.getElementById('checkout-modal').classList.remove('hidden');
+    }
+
+    function closeCheckoutModal() {
+      document.getElementById('checkout-modal').classList.add('hidden');
+    }
+
+    // Toggle address requirement if Shop Pickup is selected
+    document.querySelectorAll('input[name="deliveryMode"]').forEach(radio => {
+      radio.addEventListener('change', (e) => {
+        const addrInput = document.getElementById('cust-address');
+        const addrWrap = document.getElementById('address-wrapper');
+        if (e.target.value.includes('Shop Pickup')) {
+          addrInput.required = false;
+          addrWrap.classList.add('opacity-60');
+          addrInput.placeholder = 'Optional (Pickup from Main Road Khureri, Murar, Gwalior)';
+        } else {
+          addrInput.required = true;
+          addrWrap.classList.remove('opacity-60');
+          addrInput.placeholder = 'House/Colony, Landmark, Area, City, Pincode...';
+        }
+      });
+    });
+
+    // Handle Online Order Submission -> Generate Digital Receipt + WhatsApp Dispatch
+    document.getElementById('checkout-form').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const name = document.getElementById('cust-name').value.trim();
+      const phone = document.getElementById('cust-phone').value.trim();
+      const deliveryMode = document.querySelector('input[name="deliveryMode"]:checked').value;
+      const paymentMethod = document.querySelector('input[name="paymentMethod"]:checked').value;
+      const address = document.getElementById('cust-address').value.trim() || 'Shop Pickup at Main Road Khureri, Murar, Gwalior';
+
+      const totals = getCartTotals();
+      const orderId = 'AMS-' + Math.floor(100000 + Math.random() * 900000);
+
+      // Build itemized lines
+      const orderedItems = Object.entries(cart).map(([id, qty]) => {
+        const p = products.find(item => item.id === id);
+        return p ? { name: p.name, qty, price: p.price, subtotal: p.price * qty } : null;
+      }).filter(Boolean);
+
+      const itemsHtml = orderedItems.map(i => `
+        <div class="flex justify-between gap-2 py-1 border-b border-slate-200/70">
+          <span>${i.qty}x ${i.name}</span>
+          <span class="font-bold text-slate-900 shrink-0">${formatINR(i.subtotal)}</span>
+        </div>
+      `).join('');
+
+      document.getElementById('receipt-order-id').textContent = orderId;
+      document.getElementById('receipt-details-box').innerHTML = `
+        <div class="flex justify-between"><span class="text-slate-500">Customer:</span><strong class="text-slate-900">${name} (${phone})</strong></div>
+        <div class="flex justify-between"><span class="text-slate-500">Delivery Mode:</span><strong class="text-brandIndigo">${deliveryMode}</strong></div>
+        <div class="flex justify-between"><span class="text-slate-500">Payment:</span><strong class="text-emerald-700">${paymentMethod}</strong></div>
+        <div class="text-slate-600"><span class="text-slate-500">Address:</span> ${address}</div>
+        <div class="pt-2">
+          <p class="font-extrabold text-slate-900 mb-1">Ordered Items:</p>
+          ${itemsHtml}
+          <div class="flex justify-between text-brandCrimson font-bold pt-1.5">
+            <span>🎁 Assured Free Gift</span>
+            <span>FREE (₹0)</span>
+          </div>
+          <div class="flex justify-between text-sm font-black text-slate-900 pt-2 border-t border-slate-300 mt-1.5">
+            <span>Grand Total Payable</span>
+            <span>${formatINR(totals.totalPayable)}</span>
+          </div>
+        </div>
+      `;
+
+      // Construct structured WhatsApp order message
+      const waLines = [
+        `*NEW ONLINE ORDER - AVNI MOBILE SOLUTIONS*`,
+        `Order ID: *${orderId}*`,
+        `Customer: ${name} (${phone})`,
+        `Mode: ${deliveryMode}`,
+        `Payment: ${paymentMethod}`,
+        `Address: ${address}`,
+        ``,
+        `*Items Ordered:*`,
+        ...orderedItems.map((i, idx) => `${idx + 1}. ${i.name} (Qty: ${i.qty}) - ${formatINR(i.subtotal)}`),
+        `+ FREE GIFT INCLUDED`,
+        ``,
+        `*Grand Total: ${formatINR(totals.totalPayable)}*`
+      ].join('\n');
+
+      document.getElementById('send-whatsapp-order-btn').href = `https://wa.me/${SHOP_WHATSAPP}?text=${encodeURIComponent(waLines)}`;
+
+      // Switch to receipt view & clear cart
+      document.getElementById('checkout-modal-title').textContent = 'Digital Order Invoice';
+      document.getElementById('checkout-form').classList.add('hidden');
+      document.getElementById('order-receipt-view').classList.remove('hidden');
+
+      cart = {};
+      saveCart();
+      renderCatalog();
+    });
+
+    // =========================================================================
+    // OWNER RATE & PRODUCT MANAGER
+    // =========================================================================
+    function renderAdminList() {
+      const container = document.getElementById('admin-products-list');
+      container.innerHTML = products.map(p => `
+        <div class="bg-slate-50 border border-slate-200 rounded-2xl p-3 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+          <div class="flex-1 min-w-0">
+            <span class="text-[10px] font-extrabold text-brandIndigo uppercase">${p.brand} • ${p.category}</span>
+            <p class="text-xs font-extrabold text-slate-900 truncate">${p.name}</p>
+          </div>
+          <div class="flex items-center gap-2 shrink-0">
+            <div>
+              <label class="block text-[9px] font-bold text-slate-500">Offer ₹</label>
+              <input type="number" value="${p.price}" onchange="updateProductRate('${p.id}', 'price', this.value)" class="w-20 px-2 py-1 rounded-lg bg-white border border-slate-300 text-xs font-black text-slate-900" />
+            </div>
+            <div>
+              <label class="block text-[9px] font-bold text-slate-500">MRP ₹</label>
+              <input type="number" value="${p.mrp}" onchange="updateProductRate('${p.id}', 'mrp', this.value)" class="w-20 px-2 py-1 rounded-lg bg-white border border-slate-300 text-xs font-semibold text-slate-600" />
+            </div>
+            <button onclick="deleteProduct('${p.id}')" title="Remove Product" class="mt-3 p-2 rounded-lg text-rose-600 hover:bg-rose-50 text-xs">
+              <i class="fa-solid fa-trash"></i>
+            </button>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    function updateProductRate(id, field, val) {
+      const num = parseInt(val, 10);
+      if (isNaN(num) || num <= 0) return;
+      const prod = products.find(p => p.id === id);
+      if (prod) {
+        prod[field] = num;
+        localStorage.setItem(STORAGE_PRODUCTS_KEY, JSON.stringify(products));
+        renderCatalog();
+        updateCartUI();
+      }
+    }
+
+    function deleteProduct(id) {
+      products = products.filter(p => p.id !== id);
+      delete cart[id];
+      localStorage.setItem(STORAGE_PRODUCTS_KEY, JSON.stringify(products));
+      saveCart();
+      renderAdminList();
+      renderCatalog();
+    }
+
+    document.getElementById('add-product-form').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const name = document.getElementById('new-prod-name').value.trim();
+      const brand = document.getElementById('new-prod-brand').value.trim();
+      const category = document.getElementById('new-prod-cat').value;
+      const price = parseInt(document.getElementById('new-prod-price').value, 10);
+      const mrp = parseInt(document.getElementById('new-prod-mrp').value, 10);
+      const specs = document.getElementById('new-prod-specs').value.trim();
+
+      const visualMap = {
+        speakers: 'speaker-rgb',
+        earbuds: 'earbuds-dual',
+        powerbanks: 'powerbank-mag',
+        creators: 'tripod',
+        chargers: 'charger'
+      };
+
+      products.unshift({
+        id: 'p_' + Date.now(),
+        name,
+        brand,
+        category,
+        price,
+        mrp: Math.max(mrp, price),
+        rating: '4.9',
+        reviews: 50,
+        badge: 'New Arrival',
+        specs,
+        visualType: visualMap[category] || 'charger'
+      });
+
+      localStorage.setItem(STORAGE_PRODUCTS_KEY, JSON.stringify(products));
+      e.target.reset();
+      renderAdminList();
+      renderCatalog();
+      showToast('Naya product website par add ho gaya!');
+    });
+
+    // Event Listeners Wiring
+    document.querySelectorAll('.cat-pill').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.cat-pill').forEach(b => {
+          b.classList.remove('active', 'bg-brandIndigo', 'text-white', 'font-extrabold', 'shadow-sm');
+          b.classList.add('bg-white', 'text-slate-700', 'font-bold', 'border', 'border-slate-200');
+        });
+        btn.classList.add('active', 'bg-brandIndigo', 'text-white', 'font-extrabold', 'shadow-sm');
+        btn.classList.remove('bg-white', 'text-slate-700', 'font-bold', 'border', 'border-slate-200');
+        activeCategory = btn.dataset.cat;
+        renderCatalog();
+      });
+    });
+
+    const desktopSearch = document.getElementById('desktop-search');
+    const mobileSearch = document.getElementById('mobile-search');
+    desktopSearch.addEventListener('input', (e) => {
+      searchQuery = e.target.value;
+      mobileSearch.value = searchQuery;
+      renderCatalog();
+    });
+    mobileSearch.addEventListener('input', (e) => {
+      searchQuery = e.target.value;
+      desktopSearch.value = searchQuery;
+      renderCatalog();
+    });
+
+    document.getElementById('sort-select').addEventListener('change', (e) => {
+      sortBy = e.target.value;
+      renderCatalog();
+    });
+
+    document.getElementById('reset-filters-btn').addEventListener('click', () => {
+      activeCategory = 'all';
+      searchQuery = '';
+      desktopSearch.value = '';
+      mobileSearch.value = '';
+      document.querySelector('.cat-pill[data-cat="all"]').click();
+    });
+
+    document.getElementById('open-cart-btn').addEventListener('click', openCartDrawer);
+    document.getElementById('sticky-open-cart').addEventListener('click', openCartDrawer);
+    document.getElementById('close-cart-btn').addEventListener('click', closeCartDrawer);
+    document.getElementById('proceed-checkout-btn').addEventListener('click', openCheckoutModal);
+    document.getElementById('close-checkout-btn').addEventListener('click', closeCheckoutModal);
+    document.getElementById('continue-shopping-btn').addEventListener('click', closeCheckoutModal);
+    document.getElementById('close-qv-btn').addEventListener('click', closeQuickView);
+
+    // Admin Modal Controls
+    const adminModal = document.getElementById('admin-modal');
+    document.getElementById('open-admin-btn').addEventListener('click', () => {
+      renderAdminList();
+      adminModal.classList.remove('hidden');
+    });
+    document.getElementById('footer-admin-btn').addEventListener('click', () => {
+      renderAdminList();
+      adminModal.classList.remove('hidden');
+    });
+    document.getElementById('close-admin-btn').addEventListener('click', () => adminModal.classList.add('hidden'));
+    document.getElementById('save-admin-done-btn').addEventListener('click', () => {
+      adminModal.classList.add('hidden');
+      showToast('Sabhi rates update ho gaye hain!');
+    });
+    document.getElementById('reset-default-rates-btn').addEventListener('click', () => {
+      products = [...DEFAULT_PRODUCTS];
+      localStorage.setItem(STORAGE_PRODUCTS_KEY, JSON.stringify(products));
+      renderAdminList();
+      renderCatalog();
+      updateCartUI();
+      showToast('Default prices restore ho gaye!');
+    });
+
+    // Initial Render
+    renderCatalog();
+    updateCartUI();
+  </script>
+</body>
+</html>
